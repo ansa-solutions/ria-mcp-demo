@@ -1,0 +1,47 @@
+# Files NOT to upload to Cloud Build when running `gcloud run deploy --source .`.
+
+.git/
+.gitignore
+.gcloudignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Local secrets / runtime state
+.env
+.env.local
+.tokens.local
+.service-url.local
+*.local
+
+# Dev-only
+tests/
+scripts/
+snapshots/
+vendor/
+
+# Docs not needed in image
+ClaudeCode_Prompt.md
+ConnectAI_API_Reference.md
+ConnectAI_Requirements.md
+GCP_Setup_Guide.md
+DEMO_SCRIPT.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
